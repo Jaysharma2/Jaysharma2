@@ -98,17 +98,25 @@ My work sits at the intersection of **GenAI, data engineering, and platform engi
 
 ## 📌 Featured Projects
 
-<!-- TODO: Replace the two "coming soon" entries with real links once you publish those repos. -->
-
 | Project | What it is | Highlights |
 |---|---|---|
-| 🔌 [**MCP Server Starter**](https://github.com/Jaysharma2/mcp-data-workflow-server) | Minimal MCP server over Streamable HTTP with example tools | Tool schemas, auth pattern, Docker setup |
-| ⚡ [**LLM Inference Benchmarks**](https://github.com/Jaysharma2/llm-inference-bench) | Ollama vs. vLLM across GPUs and quantization (AWQ/FP8/GGUF) | Reproducible scripts, latency/throughput results, charts |
-| ✍️ [**Handwritten Word Recognition**](https://github.com/Jaysharma2/Handwritten_Word_Recognition) | Indic handwriting recognition for 10 Indian languages (CRNN-VGG16-BN) | 🏅 **6th place**, IIIT-H IHTR @ ICDAR 2023; 90.42% CRR, 51.5% WRR |
-| 🎙️ [**Multi-Modal Emotion Recognition**](https://github.com/Jaysharma2/Multi-Modal_Multi-Focus_Emotion_Recognition) | Speech + text emotion recognition on IEMOCAP | Combined classifier 75.99% → **78.31%** with two-level attention (vs. 60.89% acoustic-only, 64.83% lexical-only) |
-| 📚 [**RAG-based Document Querying**](https://github.com/Jaysharma2/RAG_based_Document_Querying) | RAG system with LangChain and an open-source LLM | Chunking, local embeddings, dynamic DB updates |
-| 🔬 [**MoNuSeg Nuclei Segmentation**](https://github.com/Jaysharma2/MoNuSeg_Multi-organ_Nuclei_Segmentation) | Multi-organ nuclei segmentation (CS725) | Medical image segmentation |
-| 🩺 [**Cancer Diagnosis with Classical ML**](https://github.com/Jaysharma2/Cancer_Diagnosis_with_Classical_ML) | Nine-class cancer classification | Classical ML pipeline |
+| 🔌 [**MCP Data Workflow Server**](https://github.com/Jaysharma2/mcp-data-workflow-server) | Generic, open-source MCP server over Streamable HTTP with 10 data-workflow tools (ingest, profile, categorise, DDL, async workflows) | Bearer auth, path sandboxing, background workflows with an independent `verify_workflow` tool, Docker, CI, automated tests |
+| ⚡ [**LLM Inference Bench**](https://github.com/Jaysharma2/llm-inference-bench) | Benchmark harness for OpenAI-compatible servers (e.g., Ollama, vLLM) | TTFT / TPOT / E2E percentiles across concurrency levels, failure accounting, mock server, CI. No published hardware results yet |
+| ✍️ [**Handwritten Word Recognition**](https://github.com/Jaysharma2/Handwritten_Word_Recognition) | Indic handwritten word recognition (CRNN: VGG16-BN + BiLSTM + CTC, via docTR) for Devanagari, Tamil and Telugu; built for the ICDAR 2023 IHTR competition, which covered 10 languages | Code-point character recognition rate 76.7 / 90.7 / 84.1 % (Devanagari / Tamil / Telugu) on the committed 1,000-word validation sets. Placement: TODO(you): add leaderboard link |
+| 🎙️ [**Multi-Modal Emotion Recognition**](https://github.com/Jaysharma2/Multi-Modal_Multi-Focus_Emotion_Recognition) | Speech + text emotion recognition on IEMOCAP (BiLSTMs, attention pooling, gated multimodal fusion); CS772 course project at IIT Bombay | Saved notebook results on a random utterance split (not speaker-independent): gated fusion 74.4 % vs concatenation 72.2 % unweighted accuracy |
+| 📚 [**RAG-based Document Querying**](https://github.com/Jaysharma2/RAG_based_Document_Querying) | Local RAG over PDFs with LangChain, Chroma and Ollama | Recursive chunking, incremental ingestion with deterministic chunk IDs, source citations |
+| 🔬 [**MoNuSeg Nuclei Segmentation**](https://github.com/Jaysharma2/MoNuSeg_Multi-organ_Nuclei_Segmentation) | Nuclei segmentation on H&E histopathology (U-Net, Dice + MS-SSIM loss, watershed instance separation); course project. TODO(you): confirm course code | Patch-based training with augmentation, tiled full-image inference |
+| 🧬 [**Genetic-Variant Classification (MSK)**](https://github.com/Jaysharma2/Cancer_Diagnosis_with_Classical_ML) | Nine-class classification of genetic variants from clinical literature (Kaggle MSK "Redefining Cancer Treatment"), started from a course case study | Log-loss-driven model comparison with calibrated classical models |
+
+### How to read my repos
+
+| Kind | Repositories | What to expect |
+|---|---|---|
+| Production-style engineering | `mcp-data-workflow-server`, `llm-inference-bench` | Packaged, typed, tested, linted, CI |
+| Competition / course research | `Handwritten_Word_Recognition` (ICDAR 2023 IHTR), `Multi-Modal_Multi-Focus_Emotion_Recognition` (CS772), `MoNuSeg_Multi-organ_Nuclei_Segmentation` (course project) | Research code and notebooks; each README states the evaluation protocol and its limitations |
+| Started from a tutorial, case study or official example | `RAG_based_Document_Querying`, `Cancer_Diagnosis_with_Classical_ML`, `Python-Chat-Room`, `Neural_Style_Transfer` | Each README credits the starting point and lists what I changed |
+| Algorithms | `Visual-Sudoku-Solver` | Backtracking solver |
+| Design only | `Tour_planning_LLM_Chatbot` | Problem statement and design notes; no implementation |
 
 ---
 
