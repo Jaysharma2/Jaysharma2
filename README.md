@@ -116,7 +116,6 @@ My work sits at the intersection of **GenAI, data engineering, and platform engi
 | Competition / course research | `Handwritten_Word_Recognition` (ICDAR 2023 IHTR), `Multi-Modal_Multi-Focus_Emotion_Recognition` (CS772), `MoNuSeg_Multi-organ_Nuclei_Segmentation` (course project) | Research code and notebooks; each README states the evaluation protocol and its limitations |
 | Started from a tutorial, case study or official example | `RAG_based_Document_Querying`, `Cancer_Diagnosis_with_Classical_ML`, `Python-Chat-Room`, `Neural_Style_Transfer` | Each README credits the starting point and lists what I changed |
 | Algorithms | `Visual-Sudoku-Solver` | Backtracking solver |
-| Design only | `Tour_planning_LLM_Chatbot` | Problem statement and design notes; no implementation |
 
 ---
 
